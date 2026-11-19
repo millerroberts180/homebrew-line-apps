@@ -1,6 +1,6 @@
 cask "glow-app" do
   version "0.1.0"
-  sha256 "221f69c493a4ea1e387d5c8cd9b710187a33606b432a0ef00b10bb03f78dcee8"
+  sha256 "37e1c09becef763b7d44db3847d14b65f0c35337f62963047fb90fc58fac90ec"
 
   url "https://lineapps.vercel.app/downloads/Glow-#{version}.dmg"
   name "Glow"

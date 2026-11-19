@@ -1,6 +1,6 @@
 cask "tuck" do
   version "1.0.0"
-  sha256 "92fc87aff0877d87d8c5fb19fd9ef19dbba9d9b63125b42bb974dc26832916a1"
+  sha256 "88d17d7bf9e8bff00d13d02c0a48fe3a0721dcd8ae1ce76917d9c3c44f935e73"
 
   url "https://lineapps.vercel.app/downloads/Tuck-#{version}.dmg"
   name "Tuck"
@@ -17,13 +17,19 @@ cask "tuck" do
 
   app "Tuck.app"
 
-  uninstall quit: "app.tuck.prototype"
+  uninstall quit: [
+    "com.millerroberts.Tuck",
+    "app.tuck.prototype",
+  ]
 
   zap trash: [
     "~/Library/Application Support/Tuck",
     "~/Library/Caches/app.tuck.prototype",
+    "~/Library/Caches/com.millerroberts.Tuck",
     "~/Library/HTTPStorages/app.tuck.prototype",
+    "~/Library/HTTPStorages/com.millerroberts.Tuck",
     "~/Library/Preferences/app.tuck.prototype.plist",
+    "~/Library/Preferences/com.millerroberts.Tuck.plist",
   ]
 
   caveats <<~EOS

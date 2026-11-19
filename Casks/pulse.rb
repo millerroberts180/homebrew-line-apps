@@ -1,6 +1,6 @@
 cask "pulse" do
   version "0.2.0"
-  sha256 "8b826aba5a2dae5e292e5c925c6809652088287def31fb1ed5b2c112cd106f80"
+  sha256 "02f7953945b1a49a0e7313dd96bae7a000890fb16460b618b14e8dab254e1485"
 
   url "https://lineapps.vercel.app/downloads/Pulse-#{version}.zip"
   name "Pulse"
