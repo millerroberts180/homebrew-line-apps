@@ -1,6 +1,6 @@
 cask "tuck" do
   version "1.0.0"
-  sha256 "88d17d7bf9e8bff00d13d02c0a48fe3a0721dcd8ae1ce76917d9c3c44f935e73"
+  sha256 "8b30831a68f2d840c713c1236f6b6f1ea0ebe1689d78dcc0044edb4315878c8e"
 
   url "https://lineapps.vercel.app/downloads/Tuck-#{version}.dmg"
   name "Tuck"
