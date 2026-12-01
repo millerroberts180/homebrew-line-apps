@@ -2,7 +2,8 @@ cask "pulse" do
   version "0.2.0"
   sha256 "02f7953945b1a49a0e7313dd96bae7a000890fb16460b618b14e8dab254e1485"
 
-  url "https://lineapps.vercel.app/downloads/Pulse-#{version}.zip"
+  url "https://github.com/millerroberts180/pulse/releases/download/v#{version}/Pulse-#{version}.zip",
+      verified: "github.com/millerroberts180/pulse/"
   name "Pulse"
   desc "Trackpad taps for links, buttons and headings, and typing sounds"
   homepage "https://lineapps.vercel.app/pulse/"

@@ -2,7 +2,8 @@ cask "tuck" do
   version "1.0.0"
   sha256 "d322a6cc935aeb6e9fd319f221d7b95dea0933afed1b2d163b0fcf75c119d279"
 
-  url "https://lineapps.vercel.app/downloads/Tuck-#{version}.dmg"
+  url "https://github.com/millerroberts180/tuck/releases/download/v#{version}/Tuck-#{version}.dmg",
+      verified: "github.com/millerroberts180/tuck/"
   name "Tuck"
   desc "Keeps windows, files, links and notes in the notch"
   homepage "https://lineapps.vercel.app/tuck/"

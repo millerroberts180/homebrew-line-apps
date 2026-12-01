@@ -2,7 +2,8 @@ cask "glow-app" do
   version "0.1.0"
   sha256 "37e1c09becef763b7d44db3847d14b65f0c35337f62963047fb90fc58fac90ec"
 
-  url "https://lineapps.vercel.app/downloads/Glow-#{version}.dmg"
+  url "https://github.com/millerroberts180/glow/releases/download/v#{version}/Glow-#{version}.dmg",
+      verified: "github.com/millerroberts180/glow/"
   name "Glow"
   desc "Brightness, volume and each monitor's own settings, from the menu bar"
   homepage "https://lineapps.vercel.app/glow/"

@@ -2,7 +2,8 @@ cask "hum" do
   version "1.0.0"
   sha256 "f1ba90f9e4d945d409ce74d4dabf339488a704752587ed1b17fbef1fff0ac6ad"
 
-  url "https://lineapps.vercel.app/downloads/Hum-#{version}.dmg"
+  url "https://github.com/millerroberts180/hum/releases/download/v#{version}/Hum-#{version}.dmg",
+      verified: "github.com/millerroberts180/hum/"
   name "Hum"
   desc "Art-first menu bar player for what Music or Spotify is playing"
   homepage "https://lineapps.vercel.app/hum/"
